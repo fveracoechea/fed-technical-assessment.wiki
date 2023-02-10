@@ -5,7 +5,7 @@
 * Never start working on a story without AC.
 
 ## Front-end documentation
-### [Coding Conventions](https://github.com/RoomstoGoDigital/roomstogatsby/wiki/Front-End-Coding-Conventions)
+### [Coding Conventions](https://github.com/fveracoechea/fed-technical-assessment/wiki/Coding-Conventions)
 ### [Documenting coding patterns](https://github.com/RoomstoGoDigital/roomstogatsby/wiki/Documenting-coding-patterns)
 
 #### Useful Docs:

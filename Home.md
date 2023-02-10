@@ -6,7 +6,7 @@
 
 ## Front-end documentation
 ### [Coding Conventions](https://github.com/fveracoechea/fed-technical-assessment/wiki/Coding-Conventions)
-### [Documenting coding patterns](https://github.com/RoomstoGoDigital/roomstogatsby/wiki/Documenting-coding-patterns)
+### [Documenting coding patterns](https://github.com/fveracoechea/fed-technical-assessment/wiki/Documenting-Coding-Patterns)
 
 #### Useful Docs:
 * [AWS: Adding-ENV-Variables](https://github.com/RoomstoGoDigital/roomstogatsby/wiki/Adding-ENV-Variables)
